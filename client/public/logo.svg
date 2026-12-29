@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="pGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect x="15" y="10" width="70" height="80" rx="14" fill="#0F172A" stroke="url(#pGrad)" stroke-width="4"/>
+  <path d="M30 32C30 26.4772 34.4772 22 40 22H60C65.5228 22 70 26.4772 70 32V68C70 73.5228 65.5228 78 60 78H40C34.4772 78 30 73.5228 30 68V32Z" fill="url(#pGrad)" fill-opacity="0.15"/>
+  <path d="M34 32H54C60 32 64 36 64 42C64 48 60 52 54 52H44V68H34V32ZM44 44H52C54.5 44 56 43 56 42C56 41 54.5 40 52 40H44V44Z" fill="white"/>
+  <circle cx="68" cy="24" r="6" fill="url(#accentGrad)" />
+  <path d="M68 62L76 68L68 74V62Z" fill="#38BDF8" />
+</svg>

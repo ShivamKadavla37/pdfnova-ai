@@ -1,0 +1,17 @@
+{
+  "name": "PDFNova AI",
+  "short_name": "PDFNova",
+  "description": "Your Documents. Smarter. Faster. All-in-one AI-powered PDF suite.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

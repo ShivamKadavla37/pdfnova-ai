@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDFNova AI — Your Documents. Smarter. Faster.</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#070913" />
+    <meta name="description" content="Merge, edit, compress, convert, secure and understand your documents with PDFNova AI." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <script>
+      document.documentElement.classList.add('dark');
+      try { localStorage.setItem('pdfnova_theme', 'dark'); } catch(e) {}
+    </script>
+  </head>
+  <body class="bg-[#070913] text-slate-100 min-h-screen selection:bg-cyan-500 selection:text-white font-sans antialiased overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
